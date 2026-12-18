@@ -1,0 +1,451 @@
+{
+  "reviewed": "2026-10-08",
+  "note_ko": "동남아(미얀마·캄보디아·라오스·필리핀)와 인근(인도네시아·동티모르)에서 공신력 있는 출처(미 재무부 OFAC 보도자료, 한국 외교부 보도자료, 각국 정부·국영통신, AP·AFP·Reuters·Al Jazeera 등 주요 언론 및 각국 대표 일간지)가 이름을 들어 보도한 스캠(사기) 범죄단지·인신매매 연루 장소만 골랐다. 좌표는 근사값이며 precision이 'compound'면 단지 자체 위치, 'town'이면 도시·마을(또는 군구) 중심점이다. 상태(status)는 '마지막으로 확인된 보도 시점'의 상태일 뿐이고, 단속 뒤 같은 지역이나 주변 단지로 옮겨 다시 운영하는 사례가 반복 보도되므로 'raided/closed'라도 지역 위험이 사라졌다는 뜻이 아니다. 숫자(구조·체포 인원)는 대부분 해당국 당국 발표이며 출처마다 다르다. 체포된 사람 중 상당수가 인신매매 피해자일 수 있으나 당국이 피해자 식별을 하지 않은 경우가 많다. 미얀마 군정 발표 수치는 독립 검증되지 않았다. 외교부 여행경보는 2026-07-10 정기 조정 기준이며, 여행 전 0404.go.kr에서 최신 단계를 확인해야 한다.",
+  "mofa_zones": [
+    {
+      "country": "KHM",
+      "zone_ko": "캄폿주 보코산 지역, 바벳시, 포이펫시",
+      "level": 3,
+      "level_ko": "3단계(출국권고)",
+      "history_ko": "2025-10-16 한국인 감금·사망 사건으로 4단계(여행금지) 발령 → 2026-07-10 정기 조정에서 3단계로 하향(상반기 감금 등 피해 신고 전년 대비 94% 감소 반영)",
+      "source": {"title": "외교부, 2026년도 상반기 여행경보 정기 조정", "publisher": "대한민국 외교부", "date": "2026-07-10", "url": "https://www.mofa.go.kr/www/brd/m_4076/view.do?seq=372324"}
+    },
+    {
+      "country": "KHM",
+      "zone_ko": "시하누크빌시, 캄보디아-태국 국경 50km 이내 지역",
+      "level": 3,
+      "level_ko": "3단계(출국권고) 유지",
+      "history_ko": "2026년 상반기 정기 조정(6.30)에서 3단계 유지. 같은 조정에서 시하누크빌주(시 제외)는 3단계→2단계(여행자제), 푸르삿주 등 태국 접경 7개 주 특별여행주의보는 해제(1단계). 2026-07-10 보도자료가 이를 함께 알림.",
+      "source": {"title": "외교부, 2026년도 상반기 여행경보 정기 조정", "publisher": "대한민국 외교부", "date": "2026-07-10", "url": "https://www.mofa.go.kr/www/brd/m_4076/view.do?seq=372324"}
+    },
+    {
+      "country": "MMR",
+      "zone_ko": "샨주 북부·동부, 까야주, 라카인주, 미야와디 지역",
+      "level": 4,
+      "level_ko": "4단계(여행금지)",
+      "history_ko": "샨주 동부(골든트라이앵글 일부)는 한국인 19명 감금·구출 사건 뒤 2023-11-24 여행금지 지정. 2026-07-10 조정에서 미야와디 지역 포함 여행금지 기간 2027-01-31까지 연장.",
+      "source": {"title": "외교부, 2026년도 상반기 여행경보 정기 조정", "publisher": "대한민국 외교부", "date": "2026-07-10", "url": "https://www.mofa.go.kr/www/brd/m_4076/view.do?seq=372324"}
+    },
+    {
+      "country": "LAO",
+      "zone_ko": "보케오주 골든트라이앵글 경제특구",
+      "level": 4,
+      "level_ko": "4단계(여행금지)",
+      "history_ko": "2023-08-01 특별여행주의보 → 2023-11-24 3단계 → 2024-02-01 4단계(여행금지). 2026-07-10 조정에서 2027-01-31까지 연장.",
+      "source": {"title": "라오스 골든트라이앵글 경제특구 여행경보 4단계(여행금지) 상향 보도자료", "publisher": "대한민국 외교부", "date": "2024-01", "url": "https://www.mofa.go.kr/www/brd/m_4076/view.do?seq=370469"}
+    }
+  ],
+  "sites": [
+    {
+      "id": "mmr-kk-park",
+      "name_ko": "KK파크",
+      "name_orig": "KK Park (Myawaddy Township, Kayin State)",
+      "country": "MMR",
+      "lon": 98.5207,
+      "lat": 16.6476,
+      "precision": "compound",
+      "status": "raided/closed",
+      "latest_event_date": "2025-12-17",
+      "scale": "2,198명 체포(2025-10-20, 미얀마 국영매체), 태국으로 약 1,500명 탈출",
+      "desc_ko": "미야와디 남쪽 모에이강변(태국 매솟 맞은편)의 대형 스캠단지로, 미 재무부가 카렌민족군(KNA) 보호 아래 강제 사기노동이 이뤄진 곳으로 지목했다. 2025년 10월 미얀마군이 급습해 건물을 폭파·철거했으나 AP는 노동자들이 인근 다른 단지로 옮겨 사기가 계속된다고 보도했다.",
+      "sources": [
+        {"title": "Treasury Sanctions Burma Warlord and Militia Tied to Cyber Scam Operations", "publisher": "U.S. Department of the Treasury", "date": "2025-05-05", "url": "https://home.treasury.gov/news/press-releases/sb0129"},
+        {"title": "Myanmar military arrests more than 2,000 people at infamous scam centre", "publisher": "Al Jazeera", "date": "2025-10-21", "url": "https://www.aljazeera.com/news/2025/10/21/myanmar-military-arrests-more-than-2000-people-at-infamous-scam-centre"},
+        {"title": "Myanmar has declared a zero tolerance policy for cyberscams, but the fraud goes on", "publisher": "AP (PBS News 게재)", "date": "2025-12-17", "url": "https://www.pbs.org/newshour/world/myanmar-has-declared-a-zero-tolerance-policy-for-cyberscams-but-the-fraud-goes-on"}
+      ]
+    },
+    {
+      "id": "mmr-shwe-kokko",
+      "name_ko": "쉐꼬꼬(야타이 신도시)",
+      "name_orig": "Shwe Kokko / Yatai New City (Myawaddy Township, Kayin State)",
+      "country": "MMR",
+      "lon": 98.5309,
+      "lat": 16.8205,
+      "precision": "compound",
+      "status": "raided/closed",
+      "latest_event_date": "2025-11-24",
+      "scale": "6일간 외국인 1,746명 체포(2025-11-18~24, 미얀마 국영매체)",
+      "desc_ko": "미 재무부가 2025년 9월 '버마의 주요 스캠 허브'로 지목해 9개 대상을 제재한 곳으로, 취업 사기로 데려온 사람을 감금·폭행하고 몸값을 요구했다고 밝혔다. 2025년 11월 미얀마군이 급습했으나 해당 수치는 군정 발표로 독립 검증되지 않았다.",
+      "sources": [
+        {"title": "Treasury Sanctions Southeast Asian Networks Targeting Americans with Cyber Scams", "publisher": "U.S. Department of the Treasury", "date": "2025-09-08", "url": "https://home.treasury.gov/news/press-releases/sb0237"},
+        {"title": "Myanmar's military says it has raided a second major online scam center", "publisher": "AP (PBS News 게재)", "date": "2025-11-19", "url": "https://www.pbs.org/newshour/world/myanmars-military-says-it-has-raided-a-second-major-online-scam-center"},
+        {"title": "1,000+ foreigners detained as Myanmar state TV broadcasts army crackdown on 'scam centres'", "publisher": "AP (Gulf News 게재)", "date": "2025-11-25", "url": "https://gulfnews.com/world/asia/1st-ld-writethru-3778-1.500358215"}
+      ]
+    },
+    {
+      "id": "mmr-myawaddy-other",
+      "name_ko": "미야와디 군구 기타 단지(아폴로·헝성 파크4·데코 파크·환야 등, DKBA 통제 지역 포함)",
+      "name_orig": "Myawaddy Township compounds (Apollo, Hengsheng Park 4, Deko Park, Huanya; DKBA-controlled areas)",
+      "country": "MMR",
+      "lon": 98.5106,
+      "lat": 16.6886,
+      "precision": "town",
+      "status": "active per latest report",
+      "latest_event_date": "2026-06-24",
+      "scale": "DKBA 통제 지역 4곳에 5,300명 이상 갇혀 있음(인권단체 서한, Reuters 2026-06 보도)",
+      "desc_ko": "KK파크·쉐꼬꼬 단속 뒤에도 미야와디 군구 내 다른 단지들이 Starlink로 운영을 이어가며 인력이 옮겨갔다고 AP가 보도했다(C4ADS 위성분석: 알려진 21곳 중 14곳이 2025년 중 증축). 2026년 6월 Reuters는 민주카렌불교군(DKBA) 통제 지역 4곳에 5,300명 이상이 갇혀 있다는 인권단체 주장을 전했다. 좌표는 미야와디 읍 중심점(군구 단위 근사).",
+      "sources": [
+        {"title": "Myanmar has declared a zero tolerance policy for cyberscams, but the fraud goes on", "publisher": "AP (PBS News 게재)", "date": "2025-12-17", "url": "https://www.pbs.org/newshour/world/myanmar-has-declared-a-zero-tolerance-policy-for-cyberscams-but-the-fraud-goes-on"},
+        {"title": "Over 5,000 people trapped in Myanmar scam centers near Thai border, rights group says", "publisher": "Reuters (Interaksyon 게재)", "date": "2026-06-24", "url": "https://interaksyon.philstar.com/?p=315399"}
+      ]
+    },
+    {
+      "id": "mmr-payathonzu",
+      "name_ko": "파야똔주(쓰리파고다 고개)",
+      "name_orig": "Payathonzu (Three Pagodas Pass), Kayin State",
+      "country": "MMR",
+      "lon": 98.3956,
+      "lat": 15.2995,
+      "precision": "town",
+      "status": "unknown",
+      "latest_event_date": "2025-02",
+      "scale": "콜센터 위장 상점 200여 곳 대부분 폐쇄(2025-02, Bangkok Post)",
+      "desc_ko": "태국이 2025년 2월 5일 미야와디·타칠레익과 함께 전력 공급을 끊은 스캠 거점 3곳 중 하나다. 중국계 조직이 식당·이발소·게임방으로 위장한 콜센터를 운영했으나 단전 뒤 대부분 문을 닫았다고 보도됐다.",
+      "sources": [
+        {"title": "Power cut to scam centres along Myanmar border", "publisher": "Bangkok Post", "date": "2025-02-05", "url": "https://bangkokpost.com/thailand/general/2954672/power-cut-to-scam-centres-along-myanmar-border"},
+        {"title": "Chinese-led scam gangs leave Payathonzu", "publisher": "Bangkok Post", "date": "2025-02", "url": "https://bangkokpost.com/thailand/general/2960290/chinese-led-scam-gangs-leave-payathonzu"}
+      ]
+    },
+    {
+      "id": "mmr-tachileik",
+      "name_ko": "타칠레익",
+      "name_orig": "Tachileik, Shan State",
+      "country": "MMR",
+      "lon": 99.8833,
+      "lat": 20.45,
+      "precision": "town",
+      "status": "unknown",
+      "latest_event_date": "2025-02-05",
+      "scale": "689명 체포(태국인 148명 포함, 2024-02-23 1G1호텔 인근 단속)",
+      "desc_ko": "태국 매사이 맞은편 국경도시로, 2024년 2월 온라인 도박·사기 업소 단속에서 689명이 체포됐고 2025년 2월 태국이 전력 공급을 끊은 스캠 거점 중 하나다. 한국 외교부는 한국인 19명 감금·구출 사건 뒤 이곳이 속한 샨주 동부를 여행금지 지역으로 지정했다.",
+      "sources": [
+        {"title": "148 Thais among 689 people arrested over online gambling, scams in Myanmar border town", "publisher": "The Nation (Thailand)", "date": "2024-02-24", "url": "https://www.nationthailand.com/thailand/general/40035860"},
+        {"title": "Power cut to scam centres along Myanmar border", "publisher": "Bangkok Post", "date": "2025-02-05", "url": "https://bangkokpost.com/thailand/general/2954672/power-cut-to-scam-centres-along-myanmar-border"},
+        {"title": "라오스 골든트라이앵글 경제특구 여행경보 4단계(여행금지) 상향 보도자료(미얀마 샨주 동부 여행금지 언급)", "publisher": "대한민국 외교부", "date": "2024-01", "url": "https://www.mofa.go.kr/www/brd/m_4076/view.do?seq=370469"}
+      ]
+    },
+    {
+      "id": "mmr-laukkaing",
+      "name_ko": "라우카이(코캉, 크라우칭 타이거 빌라 등)",
+      "name_orig": "Laukkaing / Laukkai (Kokang SAZ), Shan State",
+      "country": "MMR",
+      "lon": 98.754,
+      "lat": 23.687,
+      "precision": "town",
+      "status": "raided/closed",
+      "latest_event_date": "2025-09-29",
+      "scale": "미얀마가 중국에 넘긴 사기 용의자 3만1천 명(2023, 중국 공안부 집계); 밍 가문 11명 사형 선고",
+      "desc_ko": "코캉 지역 밍(Ming) 가문 등이 운영한 사기단지에서 탈출하려던 노동자 10명이 숨졌다고 중국 법원이 밝혔고, 2025년 9월 원저우 법원이 11명에게 사형을 선고했다. 2023~2024년 단속과 무력 충돌로 주요 단지가 해체됐다.",
+      "sources": [
+        {"title": "China court sentences 11 members of Myanmar-based crime syndicate to death", "publisher": "AP (Arab News 게재)", "date": "2025-09-30", "url": "https://www.arabnews.com/node/2617328"},
+        {"title": "Myanmar Hands Over 31,000 Telecom Scammers to China", "publisher": "OCCRP", "date": "2023-11", "url": "https://www.occrp.org/en/news/myanmar-hands-over-31000-telecom-scammers-to-china"}
+      ]
+    },
+    {
+      "id": "lao-gtsez",
+      "name_ko": "골든트라이앵글 경제특구(킹스로망 카지노 일대)",
+      "name_orig": "Golden Triangle Special Economic Zone (Kings Romans), Bokeo",
+      "country": "LAO",
+      "lon": 100.105,
+      "lat": 20.358,
+      "precision": "town",
+      "status": "unknown",
+      "latest_event_date": "2025-01-03",
+      "scale": "771명 체포(2024-08, 15개국 국적); 콜센터 267곳 폐쇄(2025-01 발표)",
+      "desc_ko": "메콩강변 보케오주의 중국계 운영 특구로, 미 재무부가 2018년 자오웨이(Zhao Wei) 조직을 인신매매·마약 등 혐의로 제재했다. 라오스 당국이 2024~2025년 콜센터를 단속했으나 한국 외교부는 2027년 1월까지 여행금지(4단계)를 유지한다.",
+      "sources": [
+        {"title": "Treasury Sanctions the Zhao Wei Transnational Criminal Organization", "publisher": "U.S. Department of the Treasury", "date": "2018-01-30", "url": "https://home.treasury.gov/news/press-releases/sm0272"},
+        {"title": "Nearly 800 suspects arrested in cyber-scam ring in Golden Triangle Special Economic Zone", "publisher": "KPL (라오스 국영통신)", "date": "2024-08-22", "url": "https://kpl.gov.la/En/detail.aspx?id=85277"},
+        {"title": "Bokeo authorities continue crackdown on scam call centres", "publisher": "Vientiane Times", "date": "2025-01-03", "url": "https://vientianetimes.org.la/freefreenews/freecontent_002_Bokeo_y25.php"}
+      ]
+    },
+    {
+      "id": "khm-golden-fortune",
+      "name_ko": "골든포춘 과학기술단지(쯔레이톰)",
+      "name_orig": "Golden Fortune Science and Technology Park / Golden Fortune Resorts World (near Chrey Thum, Kandal)",
+      "country": "KHM",
+      "lon": 105.06,
+      "lat": 10.98,
+      "precision": "town",
+      "status": "unknown",
+      "latest_event_date": "2025-10-14",
+      "scale": "인원 수치 미공개(프린스그룹 관련 146개 대상 제재)",
+      "desc_ko": "프놈펜 남쪽 쯔레이톰 마을 인근에 '기술단지'로 위장한 대형 스캠단지로, 미 재무부는 탈출했다 붙잡혀 온 노동자가 '거의 죽을 만큼' 맞았다는 주민 증언을 인용했다. 2025년 10월 미·영이 프린스그룹(천즈 회장)과 함께 제재했으며 이후 단지 운영 상태는 확인되지 않았다.",
+      "sources": [
+        {"title": "U.S. and U.K. Take Largest Action Ever Targeting Cybercriminal Networks in Southeast Asia", "publisher": "U.S. Department of the Treasury", "date": "2025-10-14", "url": "https://home.treasury.gov/news/press-releases/sb0278"}
+      ]
+    },
+    {
+      "id": "khm-sihanoukville",
+      "name_ko": "시하누크빌(골든선스카이 카지노·KB호텔 단지, 앰버 카지노 등)",
+      "name_orig": "Sihanoukville (Golden Sun Sky Casino and Hotel, K B Hotel complex, Amber Casino)",
+      "country": "KHM",
+      "lon": 103.53,
+      "lat": 10.627,
+      "precision": "town",
+      "status": "unknown",
+      "latest_event_date": "2026-01-21",
+      "scale": "앰버 카지노 단지에서 수백 명 이탈(2026-01); 시내 스캠 장소 22곳(국제앰네스티 2025, AFP 인용)",
+      "desc_ko": "미 재무부는 이곳의 골든선스카이 카지노·KB호텔 단지에서 인신매매 피해자가 가상화폐 사기에 강제 동원됐다며 2025년 9월 제재했다. 2026년 1월 천즈 체포 뒤 단속을 앞두고 수백 명이 단지를 빠져나갔다고 AFP가 보도했으며, 시하누크빌시는 외교부 3단계(출국권고) 지역이다.",
+      "sources": [
+        {"title": "Treasury Sanctions Southeast Asian Networks Targeting Americans with Cyber Scams", "publisher": "U.S. Department of the Treasury", "date": "2025-09-08", "url": "https://home.treasury.gov/news/press-releases/sb0237"},
+        {"title": "Fraudsters flee Cambodia's 'scam city' after accused boss taken down", "publisher": "AFP (New Straits Times 게재)", "date": "2026-01-21", "url": "https://www.nst.com.my/world/region/2026/01/1361377/fraudsters-flee-cambodias-scam-city-after-accused-boss-taken-down"},
+        {"title": "외교부, 2026년도 상반기 여행경보 정기 조정", "publisher": "대한민국 외교부", "date": "2026-07-10", "url": "https://www.mofa.go.kr/www/brd/m_4076/view.do?seq=372324"}
+      ]
+    },
+    {
+      "id": "khm-bavet",
+      "name_ko": "바벳(헝허 카지노 단지 등)",
+      "name_orig": "Bavet, Svay Rieng (Heng He Casino complex and others)",
+      "country": "KHM",
+      "lon": 106.135,
+      "lat": 11.07,
+      "precision": "town",
+      "status": "unknown",
+      "latest_event_date": "2026-01-31",
+      "scale": "외국인 2,044명 체포(2026-01-31, 22개 동 카지노 단지, 캄보디아 내무부)",
+      "desc_ko": "베트남 국경도시로, 미 재무부는 헝허 바벳 카지노 단지를 가상화폐 사기·강제노동과 연결해 2025년 9월 제재했다. 2026년 1월 말 22개 동 규모 카지노 단지 단속에서 외국인 2,044명이 체포됐다. 외교부 3단계(출국권고, 2025-10~2026-07에는 여행금지) 지역이다.",
+      "sources": [
+        {"title": "Treasury Sanctions Southeast Asian Networks Targeting Americans with Cyber Scams", "publisher": "U.S. Department of the Treasury", "date": "2025-09-08", "url": "https://home.treasury.gov/news/press-releases/sb0237"},
+        {"title": "Cambodia Arrests Over 2,000 Foreigners In Latest Raid On Online Scams", "publisher": "Bernama (Xinhua 인용)", "date": "2026-02-01", "url": "https://bernama.com/en/news.php?id=2519085"},
+        {"title": "외교부, 2026년도 상반기 여행경보 정기 조정", "publisher": "대한민국 외교부", "date": "2026-07-10", "url": "https://www.mofa.go.kr/www/brd/m_4076/view.do?seq=372324"}
+      ]
+    },
+    {
+      "id": "khm-poipet",
+      "name_ko": "포이펫",
+      "name_orig": "Poipet, Banteay Meanchey",
+      "country": "KHM",
+      "lon": 102.564,
+      "lat": 13.659,
+      "precision": "town",
+      "status": "active per latest report",
+      "latest_event_date": "2026-07-23",
+      "scale": "반테이민체이주 7개월간 스캠 조직 200여 곳 해체·외국인 수만 명 구금, 단지별 수백~약 2,000명(주지사 발표)",
+      "desc_ko": "태국 국경 카지노 도시로, 주 당국은 2026년 7월 대규모 단속에도 포이펫은 '아직 완전히 정리되지 않았다'고 밝혔다. 외교부 3단계(출국권고, 2025-10~2026-07에는 여행금지) 지역이다.",
+      "sources": [
+        {"title": "Cambodia dismantles more than 200 scam operations but says Poipet remains uncleared", "publisher": "The Phnom Penh Post (The Star 게재)", "date": "2026-07-23", "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/07/23/cambodia-dismantles-more-than-200-scam-operations-but-says-poipet-remains-uncleared"},
+        {"title": "외교부, 2026년도 상반기 여행경보 정기 조정", "publisher": "대한민국 외교부", "date": "2026-07-10", "url": "https://www.mofa.go.kr/www/brd/m_4076/view.do?seq=372324"}
+      ]
+    },
+    {
+      "id": "khm-bokor",
+      "name_ko": "보코산 지역(캄폿주)",
+      "name_orig": "Bokor Mountain area, Kampot",
+      "country": "KHM",
+      "lon": 104.02,
+      "lat": 10.63,
+      "precision": "town",
+      "status": "unknown",
+      "latest_event_date": "2025-10-11",
+      "scale": "한국인 대학생 1명 사망(2025-08-08 발견), 고문 끝 숨지게 한 혐의로 중국인 3명 기소",
+      "desc_ko": "취업 사기로 캄보디아에 간 한국인 대학생이 2025년 8월 보코산 인근 차량에서 고문 흔적과 함께 숨진 채 발견됐고, 캄폿주 검찰이 중국인 3명을 살인 등 혐의로 기소했다. 이 사건으로 외교부가 2025년 10월 여행금지를 발령했고 2026년 7월 3단계(출국권고)로 낮췄다.",
+      "sources": [
+        {"title": "Cambodian prosecution indicts 3 Chinese for alleged brutal murder of S. Korean student", "publisher": "Yonhap (The Korea Times 게재)", "date": "2025-10-11", "url": "https://www.koreatimes.co.kr/foreignaffairs/20251011/cambodian-prosecution-indicts-3-chinese-for-alleged-brutal-murder-of-s-korean-student"},
+        {"title": "Korean gov't bans travel to parts of Cambodia in wake of student killing, missing Koreans", "publisher": "Korea JoongAng Daily", "date": "2025-10-15", "url": "https://www.koreajoongangdaily.com/korea/korean-govt-bans-travel-to-parts-of-cambodia-in-wake-of-student-killing-missing-koreans/12340045"},
+        {"title": "외교부, 2026년도 상반기 여행경보 정기 조정", "publisher": "대한민국 외교부", "date": "2026-07-10", "url": "https://www.mofa.go.kr/www/brd/m_4076/view.do?seq=372324"}
+      ]
+    },
+    {
+      "id": "khm-osmach",
+      "name_ko": "오스맛 리조트·로열힐 카지노 단지",
+      "name_orig": "O'Smach Resort / Royal Hill Resort and Casino, O'Smach, Oddar Meanchey",
+      "country": "KHM",
+      "lon": 103.63,
+      "lat": 14.42,
+      "precision": "town",
+      "status": "raided/closed",
+      "latest_event_date": "2026-09-07",
+      "scale": "건물 157동 중 29동이 스캠용(태국군 발표); 로열힐 구역에만 약 3,000명 거주·근무 추정(태국 보안당국, Reuters)",
+      "desc_ko": "미 재무부가 2024년 9월 인신매매 피해자 강제 사기노동을 이유로 소유주 리용팟과 오스맛 리조트를 제재했다. 2025년 12월 태국-캄보디아 국경 충돌 때 태국군이 공습 뒤 점령해 운영이 중단됐으며, 캄보디아 정부는 태국 측 설명을 부인하며 민간시설이라고 반박했다(영유권 분쟁 지역).",
+      "sources": [
+        {"title": "Treasury Sanctions Cambodian Tycoon and Businesses Linked to Human Trafficking and Forced Labor in Furtherance of Cyber and Virtual Currency Scams", "publisher": "U.S. Department of the Treasury", "date": "2024-09-12", "url": "https://home.treasury.gov/news/press-releases/jy2576"},
+        {"title": "Cambodian casino empire tied to border scam compound", "publisher": "Reuters (The Star 게재)", "date": "2026-07-16", "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/07/16/cambodian-casino-empire-tied-to-border-scam-compound"},
+        {"title": "Thailand shows observers alleged O'Smach scam and military sites", "publisher": "The Nation (Thailand)", "date": "2026-09-08", "url": "https://www.nationthailand.com/news/general/40070780"}
+      ]
+    },
+    {
+      "id": "khm-pursat-mds",
+      "name_ko": "푸르삿주 MDS 헝허 스캠단지(트모르다 경제특구 추정)",
+      "name_orig": "M D S Heng He scam compound, Pursat Province (likely MDS Thmor Da SEZ)",
+      "country": "KHM",
+      "lon": 102.8,
+      "lat": 12.35,
+      "precision": "town",
+      "status": "unknown",
+      "latest_event_date": "2025-09-08",
+      "scale": "인원 수치 미공개",
+      "desc_ko": "미 재무부가 2025년 9월 'M D S 헝허 투자'가 푸르삿주에 개발한 대형 가상화폐 사기단지로 지목해 제재했다. 재무부는 정확한 위치를 밝히지 않았으며, 현지 매체 보도로는 태국 국경 근처 트모르다 경제특구로 보여 좌표는 추정값이다.",
+      "sources": [
+        {"title": "Treasury Sanctions Southeast Asian Networks Targeting Americans with Cyber Scams", "publisher": "U.S. Department of the Treasury", "date": "2025-09-08", "url": "https://home.treasury.gov/news/press-releases/sb0237"}
+      ]
+    },
+    {
+      "id": "phl-bamban",
+      "name_ko": "밤반 준위안 테크놀로지 단지(타를락)",
+      "name_orig": "Zun Yuan Technology compound, Bamban, Tarlac",
+      "country": "PHL",
+      "lon": 120.567,
+      "lat": 15.273,
+      "precision": "town",
+      "status": "raided/closed",
+      "latest_event_date": "2024-03-13",
+      "scale": "868명 확인(필리핀인 371·중국인 427 등), 외국인 499명 추방 절차",
+      "desc_ko": "불법감금·인신매매 신고로 대통령실 산하 조직범죄대응위원회(PAOCC)가 급습한 POGO(온라인 도박업체) 단지로, 고문 흔적이 있는 말레이시아인도 발견됐다. 정부가 자산 동결을 명령했고 시장 앨리스 궈 연루 의혹으로 번졌다.",
+      "sources": [
+        {"title": "PAOCC rescues trapped workers", "publisher": "Daily Tribune", "date": "2024-03-13", "url": "https://tribune.net.ph/2024/03/13/paocc-rescues-trapped-workers"},
+        {"title": "Malacañang freezes assets of raided Pogo firm in Tarlac", "publisher": "Philippine Daily Inquirer", "date": "2024-04", "url": "https://newsinfo.inquirer.net/1927731/malacanang-freezes-assets-of-raided-pogo-firm-in-tarlac"}
+      ]
+    },
+    {
+      "id": "phl-porac",
+      "name_ko": "포락 럭키사우스99 단지(팜팡가)",
+      "name_orig": "Lucky South 99 Outsourcing, Royal Garden Estate, Porac, Pampanga",
+      "country": "PHL",
+      "lon": 120.565,
+      "lat": 15.11,
+      "precision": "town",
+      "status": "raided/closed",
+      "latest_event_date": "2024-06-05",
+      "scale": "187명 구조(외국인 158명·필리핀인 29명, 한국인 포함), 외국인 156명 추방 명령",
+      "desc_ko": "인신매매·고문·사기 혐의 수색영장으로 PAOCC가 급습한 무허가 POGO 단지로, 마약과 고문 흔적이 발견됐다. 구조된 외국인에는 중국·베트남·말레이시아·미얀마인과 함께 한국인도 있었다.",
+      "sources": [
+        {"title": "158 foreigners, 29 Filipinos rescued from Pogo hub in Pampanga", "publisher": "Philippine Daily Inquirer", "date": "2024-06", "url": "https://globalnation.inquirer.net/?p=238703"},
+        {"title": "PH to deport 156 foreign nationals rescued in Porac Pogo raid", "publisher": "Philippine Daily Inquirer", "date": "2024-06", "url": "https://newsinfo.inquirer.net/1953362/paocc-order-of-deportation"}
+      ]
+    },
+    {
+      "id": "phl-las-pinas",
+      "name_ko": "라스피냐스 신촹 네트워크 단지",
+      "name_orig": "Xinchuang Network Technology (Alabang-Zapote Road), Las Piñas, Metro Manila",
+      "country": "PHL",
+      "lon": 121.0,
+      "lat": 14.445,
+      "precision": "town",
+      "status": "raided/closed",
+      "latest_event_date": "2023-06-27",
+      "scale": "인신매매 피해자 2,724명(필리핀인 1,534·외국인 1,190, 경찰 집계)",
+      "desc_ko": "인신매매방지법 위반 혐의 영장으로 경찰이 급습한 대형 POGO 단지로, 필리핀에서 한 번에 가장 많은 인원이 구조된 사례 가운데 하나다. 업체는 경찰 조치에 법적 대응을 예고했다.",
+      "sources": [
+        {"title": "Cops rescue 2,714 workers during Pogo complex raid in Las Piñas", "publisher": "Philippine Daily Inquirer", "date": "2023-06-27", "url": "https://newsinfo.inquirer.net/1793795/cops-rescue-2714-workers-after-pogo-complex-raid-in-las-pinas"},
+        {"title": "Suspected trafficking victims rescued in Pogo hub raid", "publisher": "Philippine Daily Inquirer", "date": "2023-06-28", "url": "https://newsinfo.inquirer.net/1794066/suspected-trafficking-victims-rescued-in-pogo-hub-raid"}
+      ]
+    },
+    {
+      "id": "phl-clark",
+      "name_ko": "클라크 컬러풀앤드리프 단지(마발라캇)",
+      "name_orig": "Colorful and Leap Group, Clark Sun Valley Hub, Mabalacat, Pampanga",
+      "country": "PHL",
+      "lon": 120.545,
+      "lat": 15.185,
+      "precision": "town",
+      "status": "raided/closed",
+      "latest_event_date": "2023-06-02",
+      "scale": "약 1,090명 구조(법무부 집계 1,134명, 외국인 900명 이상)",
+      "desc_ko": "콜센터 직원으로 모집한 사람들을 가상화폐 투자 사기에 동원한 혐의로 2023년 5월 급습된 6개 동 단지로, 인도네시아 대사관에 들어온 구조 요청이 단서였다. 법무부가 8명을 인신매매 혐의로 기소했다.",
+      "sources": [
+        {"title": "DOJ indicts 8 for trafficking in relation to Clark scam hub raid where 1,000 were rescued", "publisher": "The Philippine Star", "date": "2023-06-02", "url": "https://www.philstar.com/headlines/2023/06/02/2270984/doj-indicts-8-trafficking-relation-clark-scam-hub-raid-where-1000-were-rescued"},
+        {"title": "'Human trafficking' firm busted in Clark", "publisher": "Philippine Daily Inquirer", "date": "2023-05", "url": "https://newsinfo.inquirer.net/1765387/human-trafficking-firm-busted-in-clark"}
+      ]
+    },
+    {
+      "id": "phl-pasay-smartweb",
+      "name_ko": "파사이 스마트웹 테크놀로지 건물(윌리엄스가)",
+      "name_orig": "Smart Web Technology Corp. (Williams Street), Pasay City",
+      "country": "PHL",
+      "lon": 121.0,
+      "lat": 14.54,
+      "precision": "town",
+      "status": "raided/closed",
+      "latest_event_date": "2023-10-27",
+      "scale": "필리핀·외국인 노동자 731명 확인",
+      "desc_ko": "PAOCC·법무부 인신매매 대응팀이 급습한 6층 건물로, 감금 상태였다며 고문 흔적을 보인 중국인 2명과 '어항식' 방에 있던 필리핀 여성들이 발견됐다. 당국은 면허가 취소된 뒤 이름을 바꿔 영업한 업체로 보고 있다고 보도됐다.",
+      "sources": [
+        {"title": "2 Pogos raided in Pasay City; trafficking victims rescued", "publisher": "Philippine Daily Inquirer", "date": "2023-10", "url": "https://newsinfo.inquirer.net/1852117/2-pogos-raided-in-pasay-city-trafficking-victims-rescued"}
+      ]
+    },
+    {
+      "id": "phl-pasay-onewheels",
+      "name_ko": "파사이 원휠스 콘도미니엄 스캠 허브",
+      "name_orig": "One Wheels Condominiums, Pasay City",
+      "country": "PHL",
+      "lon": 121.003,
+      "lat": 14.535,
+      "precision": "town",
+      "status": "raided/closed",
+      "latest_event_date": "2025-02",
+      "scale": "외국인 401명(한국인 24명 포함)·필리핀인 52명 적발",
+      "desc_ko": "POGO 전면 금지 뒤에도 운영된 것으로 보인 스캠 허브를 PAOCC가 급습한 사례로, 적발된 외국인에 한국인 24명이 포함됐다.",
+      "sources": [
+        {"title": "Philippines: Crackdown on POGO hub yields 400+ foreign nationals", "publisher": "Philippine News Agency (Gulf News 게재)", "date": "2025-02-27", "url": "https://gulfnews.com/world/asia/philippines/philippines-crackdown-on-pogo-hub-yields-400-foreign-nationals-1.500047694"}
+      ]
+    },
+    {
+      "id": "phl-paranaque-tambo",
+      "name_ko": "파라냐케 탐보 ATI 빌딩 스캠센터(PITX 맞은편)",
+      "name_orig": "ATI Building, Kennedy Ave., Brgy. Tambo, Parañaque City",
+      "country": "PHL",
+      "lon": 120.9935,
+      "lat": 14.5097,
+      "precision": "compound",
+      "status": "raided/closed",
+      "latest_event_date": "2025-02-20",
+      "scale": "453명 체포(중국인 137명·필리핀인 약 307명 등)",
+      "desc_ko": "중국인이 운영한 것으로 보인 스캠센터로 중국·인도 피해자를 상대로 스포츠도박·투자 사기를 벌였다고 경찰이 밝혔다. PAOCC는 중국인 간부 5명이 인신매매 혐의를 받을 수 있다며 'POGO 금지 뒤에도 영업이 이어지는 증거'라고 했다.",
+      "sources": [
+        {"title": "Philippine police arrest over 450 in 'Chinese-run' scam center raid", "publisher": "AFP (ABS-CBN 게재)", "date": "2025-02-21", "url": "https://www.abs-cbn.com/news/nation/2025/2/21/philippine-police-arrest-over-450-in-chinese-run-scam-center-raid-1022"},
+        {"title": "453 rounded up in POGO hub raid", "publisher": "The Philippine Star", "date": "2025-02-22", "url": "https://www.philstar.com/nation/2025/02/22/2423262/453-rounded-pogo-hub-raid"}
+      ]
+    },
+    {
+      "id": "phl-lapulapu",
+      "name_ko": "라푸라푸 투어리스트가든호텔 POGO(세부)",
+      "name_orig": "Tourist Garden Hotel, Brgy. Agus, Lapu-Lapu City, Cebu",
+      "country": "PHL",
+      "lon": 123.98,
+      "lat": 10.29,
+      "precision": "town",
+      "status": "raided/closed",
+      "latest_event_date": "2024-08-31",
+      "scale": "외국인 162명 적발(중국인 83·인도네시아인 70 등), 인신매매 피해자 6명 구조",
+      "desc_ko": "리조트 호텔 안에서 운영된 것으로 보인 불법 POGO로, 탈출한 인도네시아인 3명이 자국 대사관에 도움을 요청하면서 PAOCC·NBI 등이 급습했다. 일부 외국인이 인신매매 혐의로 기소됐다.",
+      "sources": [
+        {"title": "162 foreigners rescued from POGO hub in Cebu", "publisher": "The Philippine Star", "date": "2024-09-02", "url": "https://www.philstar.com/headlines/2024/09/02/2382235/162-foreigners-rescued-pogo-hub-cebu"},
+        {"title": "Raided illegal Pogo hub in Cebu nets 162 foreign workers", "publisher": "Philippine Daily Inquirer", "date": "2024-09", "url": "https://newsinfo.inquirer.net/1978805/raided-illegal-pogo-hub-in-cebu-nets-162-foreign-workers"}
+      ]
+    },
+    {
+      "id": "idn-batam",
+      "name_ko": "바탐 발로이뷰 아파트 투자사기 거점",
+      "name_orig": "Baloi View Apartments, Batam, Riau Islands",
+      "country": "IDN",
+      "lon": 104.03,
+      "lat": 1.13,
+      "precision": "town",
+      "status": "raided/closed",
+      "latest_event_date": "2026-05-09",
+      "scale": "외국인 210명 구금(베트남인 125·중국인 84·미얀마인 1)",
+      "desc_ko": "가짜 주식·외환 거래 앱으로 유럽·베트남 피해자를 노린 투자사기 거점을 이민국이 급습했다. 당국 발표에는 인신매매·강제노동 언급이 없어 '사기 거점'으로만 분류한다.",
+      "sources": [
+        {"title": "Batam Immigration Arrests 210 Foreigners in Massive Online Investment Scam Raid", "publisher": "인도네시아 국가경찰(Polri)", "date": "2026-05-09", "url": "https://inp.polri.go.id/artikel/batam-immigration-arrests-210-foreigners-in-massive-online-investment-scam-raid"},
+        {"title": "Indonesia detains over 200 foreigners over trading scam", "publisher": "Free Malaysia Today", "date": "2026-05-08", "url": "https://www.freemalaysiatoday.com/category/world/2026/05/08/indonesia-detains-over-200-foreigners-over-trading-scam"}
+      ]
+    },
+    {
+      "id": "tls-oecusse",
+      "name_ko": "오쿠시 자유무역지대(오쿠시 디지털센터 연계)",
+      "name_orig": "Oecusse Special Administrative Region free trade zone (Oecusse Digital Centre)",
+      "country": "TLS",
+      "lon": 124.36,
+      "lat": -9.2,
+      "precision": "town",
+      "status": "unknown",
+      "latest_event_date": "2025-09-11",
+      "scale": "외국인 30여 명 구금(2025-08 말, 인도네시아·말레이시아·중국 국적)",
+      "desc_ko": "UNODC가 2025년 9월 보고서에서 동티모르 오쿠시의 신설 자유무역지대와 연결된 스캠 콜센터 정황을 밝혔고, 경찰 단속으로 외국인 30여 명이 구금됐다. UNODC는 이들이 인신매매 피해자인지는 불분명하다고 했다.",
+      "sources": [
+        {"title": "UN report says scam centers are spreading in East Timor", "publisher": "AP (The Republic 게재)", "date": "2025-09-11", "url": "https://www.therepublic.com/?p=823572"}
+      ]
+    }
+  ]
+}
